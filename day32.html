@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Info Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background: #2980b9;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    select, input[type="checkbox"] {
+      margin-bottom: 15px;
+    }
+
+    input[type="submit"] {
+      background: #27ae60;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background: #219150;
+    }
+
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Information Portal</h1>
+    <p>Table of student details and a registration form</p>
+  </header>
+
+  <section>
+    <h2>Student List</h2>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Grade</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>Guru</td>
+        <td>A</td>
+        <td>25</td>
+      </tr>
+      <tr>
+        <td>Gokul</td>
+        <td>B+</td>
+        <td>21</td>
+      </tr>
+      <tr>
+        <td>Indra</td>
+        <td>A-</td>
+        <td>22</td>
+      </tr>
+      <tr>
+        <td>Arjun</td>
+        <td>B</td>
+        <td>24</td>
+      </tr>
+    </table>
+
+    <h2>Student Registration Form</h2>
+    <form>
+      <label for="course">Choose Course:</label>
+      <select id="course" name="course" required>
+        <option value="">--Select a Course--</option>
+        <option value="math">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+      </select>
+
+      <label>Extracurricular Activities:</label>
+      <input type="checkbox" id="sports" name="activities" value="Sports">
+      <label for="sports">Sports</label><br>
+      <input type="checkbox" id="music" name="activities" value="Music">
+      <label for="music">Music</label><br>
+      <input type="checkbox" id="art" name="activities" value="Art">
+      <label for="art">Art</label><br>
+
+      <br>
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+  <footer>
+    <p>2025 Student Info Portal | Task of Day 33</p>
+  </footer>
+</body>
+</html>
